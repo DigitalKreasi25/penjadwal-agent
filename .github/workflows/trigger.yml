@@ -14,7 +14,7 @@ jobs:
           STATUS=$(curl -s -o /dev/null -w "%{http_code}" -X POST \
             -H "Authorization: Bearer ${{ secrets.DISPATCH_TOKEN }}" \
             -H "Accept: application/vnd.github+json" \
-            https://api.github.com/repos/DigitalKreasi25/analisis-pekerjaan/actions/workflows/agent.yml/dispatch \
+            https://api.github.com/repos/DigitalKreasi25/analisis-pekerjaan/actions/workflows/agent.yml/dispatches \
             -d '{"ref":"main"}')
           echo "HTTP $STATUS (204 = sukses)"
           [ "$STATUS" = "204" ]
